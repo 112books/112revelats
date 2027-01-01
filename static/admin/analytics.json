@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T09:10:32.979779Z",
+  "generated": "2027-01-01T23:08:32.228298Z",
   "period": {
     "start": "2026-01-01",
     "end": "2027-01-01"
@@ -1566,7 +1566,7 @@
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 201
+      "count": 202
     },
     {
       "name": "Chrome",
@@ -1583,7 +1583,7 @@
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 150
+      "count": 151
     },
     {
       "name": "iOS",
@@ -1625,14 +1625,14 @@
     {
       "name": "tablet",
       "id": "tablet",
-      "count": 17
+      "count": 18
     }
   ],
   "locations": [
     {
       "name": "Spain",
       "id": "ES",
-      "count": 242
+      "count": 243
     },
     {
       "name": "United States",
